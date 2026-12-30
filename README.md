@@ -53,7 +53,7 @@ ________________________________________________________________________________
 _______________________________________________________________________________________________________________
 
 ## Model Formulation
-![image](https://github.com/moazzamalirind/BugFlowExperiment_Analysis2026/blob/main/Documents/Model_Structure.png)
+![image]([https://github.com/moazzamalirind/BugFlowExperiment_Analysis2026/blob/main/Documents/Model_Structure.png])
 
 _______________________________________________________________________________________________________________
 
